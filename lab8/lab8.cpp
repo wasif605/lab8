@@ -149,3 +149,131 @@ int main() {
 
     return 0;
 }
+
+
+//#include <iostream>
+//#include <string>
+//using namespace std;
+//
+//// Base class
+//class Employee {
+//protected:
+//    string name;
+//    int id;
+//
+//public:
+//    void input();
+//    void show();
+//};
+//
+//// Member function definitions
+//void Employee::input() {
+//    cout << "Enter name of the employee: ";
+//    cin >> name;
+//    cout << "Enter the identification number of the employee: ";
+//    cin >> id;
+//}
+//
+//void Employee::show() {
+//    cout << "Name is: " << name << endl;
+//    cout << "ID is: " << id << endl;
+//}
+//
+//// Derived class Manager
+//class Manager : public Employee {
+//private:
+//    string title;
+//    string salary;
+//
+//public:
+//    void input();
+//    void show();
+//};
+//
+//void Manager::input() {
+//    Employee::input();
+//    cout << "Enter Title: ";
+//    cin.ignore();
+//    getline(cin, title);
+//    cout << "Enter the Salary: ";
+//    getline(cin, salary);
+//}
+//
+//void Manager::show() {
+//    cout << "\nData for Manager:" << endl;
+//    Employee::show();
+//    cout << "Title: " << title << endl;
+//    cout << "Salary: " << salary << endl;
+//}
+//
+//// Derived class Scientist
+//class Scientist : public Employee {
+//private:
+//    int publications;
+//    string salary;
+//
+//public:
+//    void input();
+//    void show();
+//};
+//
+//void Scientist::input() {
+//    Employee::input();
+//    cout << "Enter the number of publications: ";
+//    cin >> publications;
+//    cout << "Enter the Salary: ";
+//    cin >> salary;
+//}
+//
+//void Scientist::show() {
+//    cout << "\nData for Scientist:" << endl;
+//    Employee::show();
+//    cout << "Publications: " << publications << endl;
+//    cout << "Salary: " << salary << endl;
+//}
+//
+//// Derived class Clerk
+//class Clerk : public Employee {
+//private:
+//    int overtime;
+//
+//public:
+//    void input();
+//    void show();
+//};
+//
+//void Clerk::input() {
+//    Employee::input();
+//    cout << "Enter the number of Overtime hours worked: ";
+//    cin >> overtime;
+//}
+//
+//void Clerk::show() {
+//    cout << "\nData for Clerk:" << endl;
+//    Employee::show();
+//    cout << "Overtime: " << overtime << endl;
+//}
+//
+//// Main function
+//int main() {
+//    Manager m;
+//    Scientist s;
+//    Clerk c;
+//
+//    cout << "Enter the data for Manager:\n";
+//    m.input();
+//
+//    cout << "\nEnter the data for Scientist:\n";
+//    s.input();
+//
+//    cout << "\nEnter the data for Clerk:\n";
+//    c.input();
+//
+//    cout << "\n************************************\n";
+//
+//    m.show();
+//    s.show();
+//    c.show();
+//
+//    return 0;
+//}
